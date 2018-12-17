@@ -2,6 +2,6 @@
 
 bla bla
 
-[Goto OpenTNF ](www.opentnf.org)
+[Goto OpenTNF ](http://www.opentnf.org)
 
 :satisfied:
